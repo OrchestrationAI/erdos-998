@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Book998.erdos_998",
+    "Book998.both_endpoints",
+    "Book998.window_iff",
+    "Book998.discrepancy_of_window"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
