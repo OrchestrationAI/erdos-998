@@ -1,0 +1,52 @@
+version: v0.4
+project:
+  name: "Erdős Problem 998: A Short, Lean-Verified Proof by Small Returns of an Irrational Rotation"
+  description: >-
+    For an irrational rotation, the visit discrepancy of a half-open interval is eventually bounded exactly when its length is an integer linear combination of the rotation angle and one. Both endpoints can lie outside the orbit. The proof also characterizes the allowed return windows for tolerances up to one third and bounds the discrepancy by the tolerance divided by the window width.
+  authors: [C. M. Hong]
+  responsible_maintainers: [C. M. Hong]
+  license: CC-BY-4.0
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11K38"]
+sources:
+  - title: "Erdős Problem 998: A Short, Lean-Verified Proof by Small Returns of an Irrational Rotation"
+    authors: [C. M. Hong]
+    type: paper
+    id: 10.5281/zenodo.25678748
+    location: https://doi.org/10.5281/zenodo.25678748
+    relationship: formalizes
+    license: CC-BY-4.0
+    author_endorsement: participated
+  - title: "On a conjecture of Erdős and Szüsz related to uniform distribution mod 1"
+    authors: ["H. Kesten"]
+    type: paper
+    location: https://doi.org/10.4064/aa-12-2-193-212
+    relationship: background
+  - title: Erdős Problem 998
+    location: https://www.erdosproblems.com/998
+    relationship: background
+related_formalizations:
+  - id: https://zenodo.org/records/25678748
+    relationship: adapts
+    note: Solution.lean adapts Book998.lean from the author's supplement to Lean modules.
+  - id: https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos998.lean
+    relationship: other
+    note: Earlier formalization cited in the paper for comparison. No code dependency.
+status:
+  scope: >-
+    The length criterion holds for 0 ≤ u < v ≤ 1. A separate example refutes the assertion that each endpoint must itself be on the orbit. The window result assumes positive width and tolerance 0 < c ≤ 1/3.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      framework: Orchestration AI
+      models: [Orly AI, OpenAI Codex]
+      tool_setup: Lean 4, Mathlib and AI assistance from Orchestration AI, Orly AI, Anthropic and OpenAI.
+  notes: >-
+    C. M. Hong directed the work. AI tools assisted with proofs, literature searches, computation and drafting. OpenAI Codex prepared the module adaptation and comparator files. Individual roles by lemma were not recorded.
+review:
+  status: self-assessed
+  notes: The source archive records the original Lean checks. The Challenge uses placeholders for comparison only. See the workflow for checks of this adaptation.
